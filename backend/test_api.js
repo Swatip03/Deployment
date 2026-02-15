@@ -5,7 +5,7 @@ async function test() {
   
   console.log('Testing recipe generation API...');
   
-  const res = await fetch('http://localhost:5001/api/recipe/generate', {
+  const res = await fetch('${import.meta.env.VITE_API_URL}/api/recipe', {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
